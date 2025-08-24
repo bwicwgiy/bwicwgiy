@@ -1,16 +1,27 @@
-## Hi there 👋
+ 👋 你好，我是[ZhangHuHua]
 
-<!--
-**bwicwgiy/bwicwgiy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+一名对Web开发充满热情的开发者，专注于前端技术与全栈基础，热衷于将创意转化为实用的Web应用。
 
-Here are some ideas to get you started:
+ 🚀 技术能力
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+前端开发：扎实掌握HTML5、CSS3、JavaScript(ES6+)，能够独立完成响应式网页布局与交互功能开发
+后端基础：熟悉Python、Django框架及MySQL数据库基础操作，可编写简单接口与数据查询
+框架工具：快速掌握Vue.js、ElementUI、Echarts等工具的使用，能够结合文档解决实际问题
+项目能力：具备Web项目从设计到落地的基础开发能力，注重代码规范与用户体验
+
+ 💡 学习与实践
+
+- 参与开发点餐系统，负责前端页面实现与基础交互逻辑
+- 二次开发股票投资管理系统，实践前后端分离架构
+- 解决实际开发中的问题：div自适应布局、简单接口联调、数据可视化展示等
+
+ 👨‍💻 关于我
+
+- 学习能力强，能快速适应新技术并应用于实际开发
+- 注重代码规范性与功能实用性，有持续优化的意识
+- 善于沟通需求，能积极配合团队完成开发任务
+- 正在不断提升全栈开发技能，探索更多Web开发可能性
+
+ 📫 联系我
+
+- 邮箱：[488405065@qq.com]
